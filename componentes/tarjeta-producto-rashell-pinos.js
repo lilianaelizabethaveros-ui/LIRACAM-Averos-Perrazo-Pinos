@@ -21,7 +21,7 @@ plantilla.innerHTML = `
     }
 
     :host(:hover) {
-      background-color: rgba(61, 139, 79, 0.1);
+      background-color: var(--dulce-hover, rgba(217, 119, 6, 0.12));
     }
 
     :host([destacado]) {
@@ -64,7 +64,8 @@ plantilla.innerHTML = `
       margin: 12px 0 0;
       font-size: 1.25rem;
       font-weight: 700;
-      color: #E67E22;
+      color: var(--dulce-caramelo, #E67E22); 
+      font-variant-numeric: lining-nums;
       display: block;
     }
   </style>
