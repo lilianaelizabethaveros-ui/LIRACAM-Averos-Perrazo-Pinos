@@ -239,3 +239,38 @@ tarjeta-producto p {
 .pie-pagina p {
   margin: 1px 0;
 }
+
+/* =========================================================
+   ESTILO DULCES ECUATORIANOS - COMPONENTE DE RASHELL PINOS
+   ========================================================= */
+tarjeta-producto[data-tema="dulces-ec"] {
+  --color-marca: #9A3412;         /* Cacao / dulce de leche tostado */
+  --dulce-caramelo: #C2410C;      /* Caramelo / panela artesanal */
+  --dulce-dorado: #D97706;        /* Miel / manjar dorado */
+  --dulce-crema: #FFFBEB;         /* Crema suave */
+  --dulce-borde: #F59E0B;         /* Borde caramelo cálido */
+
+  background-color: var(--dulce-crema) !important;
+  border-color: var(--dulce-borde) !important;
+  box-shadow: 0 6px 18px rgba(154, 52, 18, 0.10) !important;
+  clip-path: none !important;
+}
+
+tarjeta-producto[data-tema="dulces-ec"]:hover {
+  box-shadow: 0 10px 24px rgba(154, 52, 18, 0.18) !important;
+}
+
+tarjeta-producto[data-tema="dulces-ec"][destacado] {
+  border: 3px solid var(--dulce-caramelo) !important;
+}
+
+tarjeta-producto[data-tema="dulces-ec"] [slot="nombre"],
+tarjeta-producto[data-tema="dulces-ec"] h3 {
+  color: var(--color-marca);
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+tarjeta-producto[data-tema="dulces-ec"] p {
+  color: #4A2C18;
+}
